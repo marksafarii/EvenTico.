@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>EventTico | Premium Event Booking</title>
+    <link rel="stylesheet" href="style.css">
+    <!-- Lucide Icons -->
+    <script src="https://unpkg.com/lucide@latest"></script>
+</head>
+<body class="light-theme">
+    <!-- Liquid Background Elements -->
+    <div class="blob-container">
+        <div class="blob blob-1"></div>
+        <div class="blob blob-2"></div>
+        <div class="blob blob-3"></div>
+    </div>
+
+    <nav class="sidebar">
+        <div class="logo">
+            <span class="logo-icon">ET</span>
+            <span class="logo-text">EventTico</span>
+        </div>
+        <ul class="nav-links">
+            <li class="active" data-section="home"><i data-lucide="home"></i> <span>Home</span></li>
+            <li data-section="discover"><i data-lucide="compass"></i> <span>Discover</span></li>
+            <li data-section="tickets"><i data-lucide="ticket"></i> <span>My Tickets</span></li>
+            <li data-section="profile"><i data-lucide="user"></i> <span>Profile</span></li>
+        </ul>
+        <div class="nav-footer">
+            <button id="theme-toggle" class="theme-btn">
+                <i data-lucide="moon" class="dark-icon"></i>
+                <i data-lucide="sun" class="light-icon"></i>
+            </button>
+        </div>
+    </nav>
+
+    <main class="content">
+        <header>
+            <div class="search-bar">
+                <i data-lucide="search"></i>
+                <input type="text" placeholder="Search events, concerts, festivals...">
+            </div>
+            <div class="auth-buttons">
+                <button class="btn btn-glass" id="login-trigger">Login</button>
+                <button class="btn btn-primary" id="signup-trigger">Sign Up</button>
+            </div>
+        </header>
+
+        <section id="home-section" class="active-section">
+            <div class="hero">
+                <h1 class="animate-text">Experience the <br><span class="gradient-text">Unforgettable</span></h1>
+                <p>Book tickets to the hottest concerts and exclusive events worldwide.</p>
+                <button class="btn btn-large">Explore Now</button>
+            </div>
+
+            <div class="trending">
+                <h2>Trending Now</h2>
+                <div class="event-grid">
+                    <div class="event-card glass">
+                        <img src="/placeholder.svg?height=400&width=600" alt="Concert">
+                        <div class="event-info">
+                            <span class="category">Music</span>
+                            <h3>Neon Nights Tour</h3>
+                            <p class="date">Oct 24, 2025 • Madison Square Garden</p>
+                            <div class="price-row">
+                                <span class="price">$89.00</span>
+                                <button class="btn btn-sm">Get Tickets</button>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="event-card glass">
+                        <img src="/placeholder.svg?height=400&width=600" alt="Event">
+                        <div class="event-info">
+                            <span class="category">Tech</span>
+                            <h3>Future Web Summit</h3>
+                            <p class="date">Nov 12, 2025 • Convention Center</p>
+                            <div class="price-row">
+                                <span class="price">$150.00</span>
+                                <button class="btn btn-sm">Get Tickets</button>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="event-card glass">
+                        <img src="/placeholder.svg?height=400&width=600" alt="Exhibition">
+                        <div class="event-info">
+                            <span class="category">Art</span>
+                            <h3>Digital Dreams Expo</h3>
+                            <p class="date">Dec 05, 2025 • Modern Art Gallery</p>
+                            <div class="price-row">
+                                <span class="price">$45.00</span>
+                                <button class="btn btn-sm">Get Tickets</button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Modals -->
+        <div class="modal-overlay" id="auth-modal">
+            <div class="modal glass">
+                <button class="close-modal"><i data-lucide="x"></i></button>
+                <div class="modal-content">
+                    <div class="form-toggle">
+                        <button class="active" id="show-login">Login</button>
+                        <button id="show-signup">Sign Up</button>
+                    </div>
+                    
+                    <form id="login-form" class="auth-form active">
+                        <h2>Welcome Back</h2>
+                        <div class="input-group">
+                            <label>Email</label>
+                            <input type="email" placeholder="name@example.com" required>
+                        </div>
+                        <div class="input-group">
+                            <label>Password</label>
+                            <input type="password" placeholder="••••••••" required>
+                        </div>
+                        <button type="submit" class="btn btn-primary full-width">Sign In</button>
+                    </form>
+
+                    <form id="signup-form" class="auth-form">
+                        <h2>Create Account</h2>
+                        <div class="input-group">
+                            <label>Full Name</label>
+                            <input type="text" placeholder="John Doe" required>
+                        </div>
+                        <div class="input-group">
+                            <label>Email</label>
+                            <input type="email" placeholder="name@example.com" required>
+                        </div>
+                        <div class="input-group">
+                            <label>Password</label>
+                            <input type="password" placeholder="••••••••" required>
+                        </div>
+                        <button type="submit" class="btn btn-primary full-width">Get Started</button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>
